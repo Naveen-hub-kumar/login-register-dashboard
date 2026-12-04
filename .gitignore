@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Django
+db.sqlite3
+.env
+staticfiles/
+
+# VS Code
+.vscode/
+
+# Environment files
+*.log
